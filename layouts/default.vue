@@ -11,7 +11,7 @@
           class="text-2xl hover:cursor-pointer font-semibold font-serif hidden md:block"
           @click="sceneStore.setSection(0)"
         >
-          MingPV
+          Amit Anand
         </div>
         <ul class="flex gap-6 text-sm font-medium">
           <li>

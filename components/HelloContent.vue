@@ -11,19 +11,23 @@
         Welcome,
       </div>
       <div class="hidden md:block md:ml-2 lg:ml-8 text-stone-700/70">
-        Hello, I am Ming, a computer engineering student from Thailand
+        Hello, I am Amit, a computer engineering student
       </div>
       <div class="hidden md:block md:ml-2 lg:ml-8 text-stone-700/70">
-        with a passion for web and software development.
+        passionate about front-end development and game design.
       </div>
       <div
         class="flex md:hidden text-stone-700/70 text-start text-sm ml-4 w-[70vw]"
       >
-        Hi I'm Ming, You can explore my portfolio by clicking the menu above
+        Hi I'm Amit, You can explore my portfolio by clicking the menu above
       </div>
       <div class="ml-8 mt-2 flex flex-row justify-center items-center gap-1">
         <span class="ml-1">
-          <a href="https://github.com/MingPV">
+          <a 
+          href="https://github.com/anandamit09"
+          target="_blank"
+          rel="noopener noreferrer"
+          >
             <Icon
               name="uil:github"
               class="text-yellow-700/50 hover:text-gray-500 duration-300 transition-all text-3xl"
@@ -32,7 +36,9 @@
         </span>
         <span class="ml-1">
           <a
-            href="https://www.linkedin.com/in/pavee-jeungtanasirikul-9395362ba/"
+            href="https://www.linkedin.com/in/amit-anand-4961bb31b/"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <Icon
               name="simple-icons:linkedin"
@@ -41,19 +47,13 @@
           </a>
         </span>
         <span class="ml-1">
-          <a href="https://www.facebook.com/profile.php?id=100009174193658">
-            <Icon
-              name="simple-icons:facebook"
-              class="text-yellow-700/50 hover:text-gray-500 duration-300 transition-all text-2xl"
-            />
-          </a>
-        </span>
-        <span class="ml-1">
-          <a
-            href="https://www.instagram.com/i.muming?igsh=a3A4eDN1amtlaWhp&utm_source=qr"
+          <a 
+          href="https://hentagonist.itch.io/"
+          target="_blank"
+          rel="noopener noreferrer"
           >
             <Icon
-              name="lineicons:instagram-original"
+              name="simple-icons:facebook"
               class="text-yellow-700/50 hover:text-gray-500 duration-300 transition-all text-2xl"
             />
           </a>

@@ -2,8 +2,8 @@
 export default defineNuxtConfig({
   app: {
     head: {
-      title: "MingPV Portfolio",
-      meta: [{ name: "description", content: "mingpv portfolio website" }],
+      title: "Amit Anand Portfolio",
+      meta: [{ name: "description", content: "Amit Anand portfolio website" }],
     },
   },
 

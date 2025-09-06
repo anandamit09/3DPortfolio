@@ -10,7 +10,7 @@
         class="w-1/3 h-full pt-6 hidden md:flex flex-col items-center justify-start"
       >
         <NuxtImg
-          src="/images/mingming.png"
+          src="/images/facepic.png"
           alt="MingPV"
           width="300"
           height="300"
@@ -20,13 +20,13 @@
         />
         <div class="flex flex-col items-start w-full mt-8 gap-3">
           <div class="font-bold text-stone-100 ml-10">
-            Name: Ming
+            Name: Amit
             <span class="font-extralight text-sm ml-4 text-stone-200"
-              >(21 years old)</span
+              >(23 years old)</span
             >
           </div>
           <div class="font-bold text-stone-100 ml-10">
-            Fullname: Pavee Jeungtanasirikul
+            Fullname: Amit Anand
           </div>
           <div class="flex flex-row items-center gap-4 mt-2 ml-6">
             <Icon
@@ -34,10 +34,12 @@
               class="text-stone-100/80 duration-300 transition-all text-3xl"
             />
             <a
-              href="https://github.com/MingPV"
+              href="https://github.com/anandamit09"
+              target="_blank"
+              rel="noopener noreferrer"
               class="text-stone-200/90 hover:text-stone-100 text-sm"
             >
-              https://github.com/MingPV
+              anandamit09
             </a>
           </div>
           <div class="flex flex-row flex-wrap items-center gap-4 ml-6">
@@ -46,10 +48,12 @@
               class="duration-300 transition-all text-3xl"
             />
             <a
-              href="https://www.linkedin.com/in/mingpv/"
+              href="https://www.linkedin.com/in/amit-anand"
+              target="_blank"
+              rel="noopener noreferrer"
               class="text-stone-200/90 hover:text-stone-100 text-sm"
             >
-              https://www.linkedin.com/in/mingpv/
+              amit-anand
             </a>
           </div>
         </div>
@@ -76,10 +80,9 @@
         <div
           class="md:ml-8 mt-2 text-stone-200/70 text-start md:text-center text-xs md:text-sm lg:text-lg"
         >
-          Hi, I'm Ming, a computer engineering student from Thailand with a
-          passion for web and software development. I have experience in various
-          programming languages and frameworks, and I am always eager to learn
-          new technologies.
+          Hi, I'm Amit, a computer engineering student passionate about 
+          front-end development and game design. I love building interactive, 
+          user-friendly experiences by blending creativity with functionality.
         </div>
         <div
           class="w-full h-full bg-stone-900/40 mt-4 flex flex-col gap-4 lg:gap-3 justify-start items-start"
@@ -91,10 +94,10 @@
             <div
               class="flex flex-wrap gap-2 lg:gap-4 font-semibold font-sans text-xs md:text-sm lg:text-lg ml-2 text-stone-400"
             >
-              <div>TypeSript</div>
-              <div>JavaScript</div>
-              <div>Python</div>
               <div>C++</div>
+              <div>JavaScript</div>
+              <div>TypeSript</div>
+              <div>C#</div>
               <div>Java</div>
             </div>
           </div>
@@ -111,18 +114,8 @@
                 <div>VueJS</div>
                 <div>NuxtJS</div>
                 <div>Tailwind</div>
-                <div>jQuery</div>
-                <div>NestJS</div>
-              </div>
-              <div
-                class="flex flex-wrap gap-2 lg:gap-4 font-semibold font-sans text-xs md:text-sm lg:text-lg ml-2 text-stone-400"
-              >
-                <div>MongoDB</div>
-                <div>MySQL</div>
-                <div>PostgreSQL</div>
-                <div>Firebase</div>
-                <div>Supabase</div>
-                <div>AWS</div>
+                <div>Unity Engine</div>
+                <div>Gimp</div>
               </div>
               <div
                 class="flex flex-wrap gap-2 lg:gap-4 font-semibold font-sans text-xs md:text-sm lg:text-lg ml-2 text-stone-400"
@@ -147,27 +140,15 @@
               <div
                 class="flex flex-wrap gap-2 lg:gap-4 font-semibold font-sans text-xs md:text-sm lg:text-lg text-stone-400"
               >
-                <div>Redis</div>
-                <div>GORM</div>
-                <div>Fiber</div>
+                <div>MongoDB</div>
+                <div>MySQL</div>
+                <div>AWS</div>
                 <div>ThreeJS</div>
-                <div>Kafka</div>
               </div>
               <div
                 class="flex flex-wrap gap-2 lg:gap-4 font-semibold font-sans text-xs md:text-sm lg:text-lg text-stone-400"
               >
-                <div>Jest</div>
-                <div>Cucumber</div>
-                <div>Playwright</div>
-                <div>Scikit-learn</div>
-                <div>PyTorch</div>
-                <div>YOLO</div>
-              </div>
-              <div
-                class="flex flex-wrap gap-2 lg:gap-4 font-semibold font-sans text-xs md:text-sm lg:text-lg text-stone-400"
-              >
-                <div>Kubernetes</div>
-                <div>GitHub Actions</div>
+                <div>Unreal Engine</div>
               </div>
             </div>
           </div>

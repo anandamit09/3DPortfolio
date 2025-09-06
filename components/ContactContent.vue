@@ -9,13 +9,12 @@
         Get in touch
       </div>
       <div class="text-stone-700/60 mt-6 text-sm md:text-lg">
-        I'm always excited to make new connections, hear about new ideas, and
-        explore potential opportunities, so please feel free to reach out to me
-        at
+        I’m always open to connecting, sharing ideas, and exploring 
+        opportunities—feel free to reach out to me at
       </div>
       <!-- Email + Copy Button -->
       <div class="flex items-center gap-2 mt-6 justify-center">
-        <span class="text-stone-800/70">jeung.pavee@gmail.com</span>
+        <span class="text-stone-800/70">anand5786amit@gmail.com</span>
         <button class="transition flex justify-center" @click="copyEmail">
           <Icon
             v-show="!isCopied"
