@@ -154,7 +154,7 @@
           <div class="flex w-full h-full justify-end items-end">
             <a
               class="flex flex-row justify-end items-center gap-1 pr-4 py-2 underline underline-offset-4 text-sm font-sans hover:text-white/60"
-              href="https://github.com/MingPV/3D-Portfolio"
+              href="https://github.com/anandamit09/3DPortfolio"
               target="_blank"
               rel="noopener noreferrer"
             >
